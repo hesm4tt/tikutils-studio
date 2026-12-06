@@ -1,5 +1,0 @@
-[submodule "src/backend/vendor/tiktok-lossless-upload"]
-	path = src/backend/vendor/tiktok-lossless-upload
-	url = https://git.buwryy.net/buwryy/tiktok-lossless-upload.git
-	shallow = true
-	branch = main
