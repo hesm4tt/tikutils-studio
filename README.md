@@ -1,8 +1,8 @@
 # TikUtils Studio
 
-<p align="center"><strong>A glass-inspired Windows workspace for TikUtils.</strong><br>Patch videos, inspect public video metadata, and download available streams from one desktop app.</p>
+<p align="center"><strong>A glass-inspired desktop workspace for TikUtils.</strong><br>Patch videos, inspect public video metadata, and download available streams from one desktop app.</p>
 
-<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-69e5e0?style=for-the-badge"></a> <img alt="Platform: Windows" src="https://img.shields.io/badge/platform-Windows-ff4b70?style=for-the-badge"> <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-252b3b?style=for-the-badge"></p>
+<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-69e5e0?style=for-the-badge"></a> <img alt="Platform: Windows and macOS (Apple Silicon)" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20(Apple%20Silicon)-ff4b70?style=for-the-badge"> <img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-252b3b?style=for-the-badge"></p>
 
 ![TikUtils Studio patch screen](assets/screenshot.png)
 
